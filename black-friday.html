@@ -8,31 +8,37 @@
     ============================================================
     BLACK FRIDAY 2026
     ============================================================
-    Built 17 Nov 2026. Published 23 Nov 2026 with the three buy
-    buttons still DISABLED, because ABC does not open the plans
-    for purchase until Friday 27 November at 12AM.
+    Built 17 Nov 2026. Published 23 Nov 2026.
 
-    SECOND PUSH, Friday 27 Nov before the 6AM Instagram post:
+    27 Nov 2026: buy buttons were briefly pointed at ABC online
+    join, then ROUTED TO THE FRONT DESK instead. Reason: ABC
+    charges the plan price FLAT and does not add Florida sales
+    tax. Standard rang up $549.00 due today, no tax line, with
+    monthly dues $0.00 and upcoming fees $0.00. The fees were
+    clean, the tax was not. Every sign and all the Instagram copy
+    says "+ tax", so online came out $41 cheaper than the desk for
+    the same product, and the tax is still owed to Duval either
+    way.
 
-      1. Replace each PLACEHOLDER href below with the ABC payment
-         URL for that plan. Search for data-abc-plan to find them.
-         There are three, one per tier.
-      2. Delete is-disabled and aria-disabled on each buy link.
-      3. Delete the three bf-buy-note paragraphs that say online
-         buying opens Friday.
+    TO PUT ONLINE BUYING BACK: fix sales tax on the three Black
+    Friday plans in ABC, verify at the Payment step that the total
+    adds tax, then swap each button href back to its deep link
+    below. Keep the data-abc-plan attributes, they are the anchors.
 
-    BEFORE enabling the buttons, load each ABC URL and check two
-    things: that it lands on the right plan at the right price,
-    and that checkout ADDS SALES TAX. Every printed sign and all
-    the Instagram copy says "+ tax". If ABC charges $439 flat with
-    no tax line, online is cheaper than the front desk for the
-    same product. The fallback in that case is to leave the
-    buttons disabled and send online traffic to the desk.
+      basic
+        https://onlinejoin.abcfitness.com/signup/plan?club=40177&promo=BF26BASIC&planId=f3afa664535f41fea3b7bacff50a0a65
+      standard
+        https://onlinejoin.abcfitness.com/signup/plan?club=40177&promo=BF26STANDARD&planId=c6214bcab66d4c3183c8a74c968ec01b
+      premium
+        https://onlinejoin.abcfitness.com/signup/plan?club=40177&promo=BF26PREMIUM&planId=64749f6e5174482eb58c80a46698b887
 
-    Online promo codes, if the ABC links need them:
-      Basic    BF26BASIC
-      Standard BF26STANDARD
-      Premium  BF26PREMIUM
+    Those links need BOTH promo and planId. A promo code alone in
+    the URL does nothing, and typing the code into ABC's promo box
+    lists all ten regular plans next to the Black Friday one, each
+    carrying the $49.99 enrollment and $49 annual fees.
+
+    Also open in ABC: the Black Friday Basic plan description is
+    the wrong text, it reads "Basic 6 Month Contract".
     ============================================================
   -->
 
@@ -184,6 +190,8 @@
       pointer-events: none;
       cursor: not-allowed;
     }
+    .bf-buy-note a { color: var(--accent); text-decoration: none; }
+    .bf-buy-note a:hover { text-decoration: underline; }
     .bf-buy-note {
       color: var(--text-muted);
       font-size: 0.8rem;
@@ -338,7 +346,8 @@
             <li>Competition racks, platforms, 75 ft of turf</li>
             <li>Dumbbells to 200 lbs, calibrated plates</li>
           </ul>
-          <a href="https://onlinejoin.abcfitness.com/signup/plan?club=40177&amp;promo=BF26BASIC&amp;planId=f3afa664535f41fea3b7bacff50a0a65" data-abc-plan="basic" class="btn btn-primary bf-buy">Buy Basic</a>
+          <a href="tel:+19043291040" data-abc-plan="basic" class="btn btn-primary bf-buy">Buy Basic at the Desk</a>
+          <p class="bf-buy-note">Walk in or call <a href="tel:+19043291040">(904) 329-1040</a>. Front desk 8AM to 9PM weekdays, 8AM to 7PM weekends.</p>
         </article>
 
         <article class="bf-plan is-featured">
@@ -354,7 +363,8 @@
             <li>24/7 access</li>
             <li>Train on your own schedule, nights and weekends</li>
           </ul>
-          <a href="https://onlinejoin.abcfitness.com/signup/plan?club=40177&amp;promo=BF26STANDARD&amp;planId=c6214bcab66d4c3183c8a74c968ec01b" data-abc-plan="standard" class="btn btn-primary bf-buy">Buy Standard</a>
+          <a href="tel:+19043291040" data-abc-plan="standard" class="btn btn-primary bf-buy">Buy Standard at the Desk</a>
+          <p class="bf-buy-note">Walk in or call <a href="tel:+19043291040">(904) 329-1040</a>. Front desk 8AM to 9PM weekdays, 8AM to 7PM weekends.</p>
         </article>
 
         <article class="bf-plan">
@@ -371,7 +381,8 @@
             <li>Unlimited Therabody recovery boots</li>
             <li>3 guest passes a month</li>
           </ul>
-          <a href="https://onlinejoin.abcfitness.com/signup/plan?club=40177&amp;promo=BF26PREMIUM&amp;planId=64749f6e5174482eb58c80a46698b887" data-abc-plan="premium" class="btn btn-primary bf-buy">Buy Premium</a>
+          <a href="tel:+19043291040" data-abc-plan="premium" class="btn btn-primary bf-buy">Buy Premium at the Desk</a>
+          <p class="bf-buy-note">Walk in or call <a href="tel:+19043291040">(904) 329-1040</a>. Front desk 8AM to 9PM weekdays, 8AM to 7PM weekends.</p>
         </article>
 
       </div>
