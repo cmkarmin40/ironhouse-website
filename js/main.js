@@ -334,7 +334,6 @@ document.addEventListener('DOMContentLoaded', () => {
     'AmberLynn': 'tamber548@gmail.com',
     'Amber Shields': 'Coach@movewithsila.com',
     'Priscilla': 'priscillatamborini@gmail.com',
-    'Julian Magdaleno': 'coachjulian.enigma@gmail.com',
     'Stella': 'Luzabinuman@hotmail.com',
     'Andrew Clayton': 'andrew@firstcalledstrength.com'
   };
