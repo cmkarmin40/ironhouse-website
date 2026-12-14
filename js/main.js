@@ -332,7 +332,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const trainerEmails = {
     'Daniel Lott': 'Wmlott@gmail.com',
     'AmberLynn': 'tamber548@gmail.com',
-    'Amber Shields': 'Coach@movewithsila.com',
     'Priscilla': 'priscillatamborini@gmail.com',
     'Stella': 'Luzabinuman@hotmail.com',
     'Andrew Clayton': 'andrew@firstcalledstrength.com'
@@ -412,6 +411,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // --- EverClimb per-coach cc: EverClimb always gets it, coach is added on top ---
+  const EC_BASE_CC = 'EverClimbFitness@gmail.com';
+  const ecTrainerEmails = {
+    'Amber Shields': 'Coach@movewithsila.com'
+  };
+
+  function syncEcCc(trainer) {
+    const cc = document.getElementById('ec-cc');
+    if (!cc) return;
+    const coach = trainer ? (ecTrainerEmails[trainer] || '') : '';
+    cc.value = coach ? EC_BASE_CC + ',' + coach : EC_BASE_CC;
+  }
+
+  const ecTrainerSelect = document.getElementById('ec-trainer');
+  if (ecTrainerSelect) {
+    ecTrainerSelect.addEventListener('change', () => syncEcCc(ecTrainerSelect.value));
+  }
+
   // --- EverClimb trainer buttons: pre-fill EverClimb form ---
   document.querySelectorAll('[data-ec-trainer]').forEach(link => {
     link.addEventListener('click', () => {
@@ -422,6 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (trainerSel) trainerSel.value = trainer;
       if (message && !message.value) message.value = `I'd like to book a free consult with ${trainer}.`;
       if (subject) subject.value = `EverClimb Consult Request — ${trainer}`;
+      syncEcCc(trainer);
     });
   });
 
