@@ -138,6 +138,8 @@
           </label>
           <input type="email" name="email" placeholder="Enter your email here" required>
           <input type="hidden" name="_subject" value="New 3-Day Pass Request - Iron House Gym">
+          <!-- Honeypot: hidden from humans, bots fill it, Formspree discards the submission -->
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="source" id="pass-source" value="direct">
           <input type="hidden" name="utm_content" id="pass-utm-content" value="">
           <input type="hidden" name="opened_via" id="pass-opened-via" value="auto">
@@ -461,6 +463,8 @@
             <textarea id="th-message" name="message" placeholder="Strength, hypertrophy, weight loss, contest prep — whatever you're after."></textarea>
           </div>
           <input type="hidden" name="_subject" id="th-subject" value="New Trainer Consult Request - Iron House Gym">
+          <!-- Honeypot: hidden from humans, bots fill it, Formspree discards the submission -->
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_cc" id="th-cc" value="">
           <button type="submit" class="btn btn-primary">Send Consult Request</button>
         </form>
@@ -577,6 +581,8 @@
             <textarea id="ec-message" name="message" placeholder="Contest prep, fat loss, muscle building, endurance, general health &mdash; whatever you're after."></textarea>
           </div>
           <input type="hidden" name="_subject" id="ec-subject" value="New EverClimb Consult Request">
+          <!-- Honeypot: hidden from humans, bots fill it, Formspree discards the submission -->
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_cc" id="ec-cc" value="EverClimbFitness@gmail.com">
           <button type="submit" class="btn btn-primary">Send Consult Request</button>
         </form>
@@ -1375,6 +1381,8 @@
             <textarea id="message" name="message" placeholder="Tell us about your goals..."></textarea>
           </div>
           <input type="hidden" name="_subject" value="New Contact Form - Iron House Gym">
+          <!-- Honeypot: hidden from humans, bots fill it, Formspree discards the submission -->
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="trainer" id="trainer-field" value="">
           <input type="hidden" name="_cc" id="trainer-cc" value="">
           <button type="submit" class="btn btn-primary">Send Message</button>

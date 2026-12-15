@@ -1874,3 +1874,14 @@ section {
   font-size: 0.95rem;
 }
 
+
+/* Honeypot field: visually hidden spam trap. Not display:none, so bots that
+   skip hidden inputs still fill it. Kept out of tab order and the a11y tree. */
+.hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

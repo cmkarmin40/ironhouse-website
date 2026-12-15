@@ -160,6 +160,8 @@
             <span>Text me my pass. I agree to receive texts from Iron House Gym about my pass and membership. Message and data rates may apply. Reply STOP to opt out. <a href="sms-terms" target="_blank" rel="noopener">See SMS Terms</a>.</span>
           </label>
           <input type="hidden" name="_subject" value="New 3-Day Pass Request (free-pass page) - Iron House Gym">
+          <!-- Honeypot: hidden from humans, bots fill it, Formspree discards the submission -->
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="source" id="free-pass-source" value="direct">
           <input type="hidden" name="utm_content" id="free-pass-utm-content" value="">
           <input type="hidden" name="opened_via" id="free-pass-opened-via" value="page">
