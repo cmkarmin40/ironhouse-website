@@ -331,9 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- Trainer consult pre-fill ---
   const trainerEmails = {
     'Daniel Lott': 'Wmlott@gmail.com',
-    'AmberLynn': 'tamber548@gmail.com',
     'Priscilla': 'priscillatamborini@gmail.com',
-    'Stella': 'Luzabinuman@hotmail.com',
     'Andrew Clayton': 'andrew@firstcalledstrength.com'
   };
 
@@ -344,7 +342,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Show/hide trainer dropdown when interest changes
   if (interestSelect && trainerSelectGroup) {
     interestSelect.addEventListener('change', () => {
-      if (interestSelect.value === 'personal-training') {
+      if (interestSelect.value === 'coaching') {
         trainerSelectGroup.style.display = '';
       } else {
         trainerSelectGroup.style.display = 'none';
@@ -414,7 +412,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- EverClimb per-coach cc: EverClimb always gets it, coach is added on top ---
   const EC_BASE_CC = 'EverClimbFitness@gmail.com';
   const ecTrainerEmails = {
-    'Amber Shields': 'Coach@movewithsila.com'
+    'Amber Shields': 'Coach@movewithsila.com',
+    'AmberLynn': 'tamber548@gmail.com',
+    'Stella': 'Luzabinuman@hotmail.com'
   };
 
   function syncEcCc(trainer) {
