@@ -330,7 +330,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Trainer consult pre-fill ---
   const trainerEmails = {
-    'Daniel Lott': 'Wmlott@gmail.com',
     'Priscilla': 'priscillatamborini@gmail.com',
     'Andrew Clayton': 'andrew@firstcalledstrength.com'
   };
