@@ -348,6 +348,16 @@ h4 { font-size: 1.2rem; }
 .holiday-bar + .hours-bar {
   margin-top: 0;
 }
+.holiday-bar-note {
+  width: 100%;
+  font-size: 0.78rem;
+  color: rgba(6, 18, 28, 0.78);
+}
+.free-pass-banner-note {
+  font-size: 0.82rem;
+  opacity: 0.85;
+  margin-top: -6px;
+}
 
 @media (max-width: 640px) {
   .holiday-bar {
