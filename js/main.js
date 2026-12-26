@@ -331,7 +331,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- Trainer consult pre-fill ---
   const trainerEmails = {
     'Priscilla': 'priscillatamborini@gmail.com',
-    'Andrew Clayton': 'andrew@firstcalledstrength.com'
+    'Andrew Clayton': 'andrew@firstcalledstrength.com',
+    'AmberLynn': 'tamber548@gmail.com'
   };
 
   const interestSelect = document.getElementById('interest');
@@ -412,7 +413,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const EC_BASE_CC = 'EverClimbFitness@gmail.com';
   const ecTrainerEmails = {
     'Amber Shields': 'Coach@movewithsila.com',
-    'AmberLynn': 'tamber548@gmail.com',
     'Stella': 'Luzabinuman@hotmail.com'
   };
 
