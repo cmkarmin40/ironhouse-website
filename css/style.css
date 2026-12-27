@@ -746,6 +746,21 @@ section {
   margin: 0 auto;
 }
 
+/* Column counts live here, not inline, so the mobile stack below can win. */
+.pricing-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.pricing-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 700px;
+}
+.pricing-grid-passes {
+  margin: 24px auto 0;
+}
+.pricing-grid-sauna {
+  margin: 0 auto 32px;
+}
+
 .pricing-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -1248,9 +1263,13 @@ section {
     grid-template-columns: 1fr;
   }
 
-  .pricing-grid {
+  .pricing-grid,
+  .pricing-grid-2,
+  .pricing-grid-3 {
     grid-template-columns: 1fr;
     max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .footer-grid {
